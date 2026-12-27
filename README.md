@@ -1,4 +1,4 @@
-# Genesis in forty days
+# Genesis in 29 days
 
 A static site (plain HTML/CSS/JS, no build step). Host it with GitHub Pages: Settings, Pages, Deploy from a branch, `main`, `/ (root)`.
 
@@ -9,7 +9,7 @@ The site can take its words from a Google Sheet, so the host edits cells and eve
 2. In the new sheet: Share, General access, Anyone with the link, Viewer.
 3. Paste its link into `config.js` between the quotes and commit.
 
-Keep the tab names (`Days`, `Site`) and the header rows as they are. Anyone who finds the sheet's link can read it, but only the host can edit it. If the sheet can't be reached, the site shows the words in `content.js`.
+Keep the tab names (`Days`, `Site`) and the header rows as they are. Anyone who finds the sheet's link can read it, but only the host can edit it. If the sheet can't be reached, or its Days tab doesn't have 29 rows, the site shows the words in `content.js`.
 
 ## Files
 `content.js` default words, podcast episodes, picture captions. `app.js` the page. `style.css` the look. `art/` pictures.
