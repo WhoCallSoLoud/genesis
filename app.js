@@ -21,8 +21,8 @@ function draw(){
 <main>${SITE.announcement?`<div class="news"><p>${E(SITE.announcement)}</p></div>`:''}
 <article id="sheet"><figure class="plate">${img(pk,1)}<figcaption>${E(P[pk][0])}</figcaption></figure>
 <div class="body"><div class="when"><span>${long(d.t)}</span><span>Day ${d.i+1} of 40</span></div>
-<section class="act"><p class="k">${E(d.kind)}</p><h2>${E(d.title)}</h2><p class="txt">${E(d.text)}</p>${/^https:\/\//.test(d.url)?`<a href="${E(d.url)}">${E(d.label||'Open the link')}</a>`:''}</section>
 <section><p><b>Listen, ${mins(d)} minutes</b></p><ul class="eps">${d.eps.map(n=>`<li>Episode ${n}: ${E(EP[n][0])}</li>`).join('')}</ul><a href="${POD}">Open Genesis in 50 Days</a></section>
+<section class="act"><p class="k">${E(d.kind)}</p><h2>${E(d.title)}</h2><p class="txt">${E(d.text)}</p>${/^https:\/\//.test(d.url)?`<a href="${E(d.url)}">${E(d.label||'Open the link')}</a>`:''}</section>
 ${d.note?`<p class="note txt"><b>Note from the host.</b> ${E(d.note)}</p>`:''}
 <div class="nav"><label class="tick"><input type="checkbox" id="done"${done[d.i]?' checked':''}>Done</label><button class="btn" data-go="${d.i-1}"${d.i?'':' disabled'}>Previous</button><button class="btn" data-go="${d.i+1}"${d.i<39&&!shut(d.i+1)?'':' disabled'}>Next</button></div>
 <div class="week" role="group" aria-label="This week">${row(D.slice(Math.max(0,m),m+7))}</div></div></article>
